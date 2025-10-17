@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Next Wave Portal</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;background:#0a0a0a;color:#fff}
+    header{background:rgba(0,0,0,0.9);display:flex;align-items:center;justify-content:space-between;padding:15px 30px;position:sticky;top:0;z-index:1000;backdrop-filter:blur(6px)}
+    header h1{font-size:1.8rem;color:#00bfff;letter-spacing:1px}
+    nav{display:flex;gap:18px}
+    nav a{color:#fff;text-decoration:none;font-weight:600;transition:all .2s}
+    nav a:hover{color:#00bfff;transform:scale(1.05)}
+    .hero{height:500px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;animation:moveBg 22s linear infinite}
+    @keyframes moveBg{0%{background-position:center 0}100%{background-position:center -1000px}}
+    .hero h2{font-size:2.6rem;margin-bottom:8px;animation:fadeDown 1.6s}
+    .hero p{font-size:1.15rem;color:#e6eef8;animation:fadeUp 1.8s}
+    .hero a{display:inline-block;margin-top:22px;padding:12px 36px;background:#00bfff;color:#001018;border-radius:28px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,191,255,0.12);animation:float 3s ease-in-out infinite}
+    .hero a:hover{transform:scale(1.03);background:#0095cc}
+    @keyframes fadeDown{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    .courses{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;padding:56px 20px;background:linear-gradient(180deg,#0f1111,#070708)}
+    .card{width:300px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.04);border-radius:14px;padding:18px;text-align:center;transition:transform .25s,box-shadow .25s}
+    .card img{width:100%;border-radius:10px;margin-bottom:12px}
+    .card h3{color:#00bfff;margin-bottom:8px}
+    .card p{color:#cfd8e3;font-size:.95rem;margin-bottom:12px}
+    .card button{padding:10px 22px;border-radius:999px;border:0;background:#00bfff;color:#001018;font-weight:700}
+    .card:hover{transform:translateY(-10px);box-shadow:0 18px 45px rgba(0,191,255,0.08)}
+    footer{text-align:center;padding:20px;background:#000;color:#9aa7b8;font-size:.9rem}
+    @media(max-width:800px){header{padding:12px 18px}header h1{font-size:1.4rem}.hero{height:420px}.hero h2{font-size:1.9rem}.courses{padding:36px 12px}.card{width:100%;max-width:420px}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Next Wave Portal</h1>
+    <nav>
+      <a href="#signin">Sign In</a>
+      <a href="#courses">Courses</a>
+      <a href="#">Offers</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <h2 id="hero-heading">Welcome to Next Wave Portal</h2>
+      <p>Discover various courses and offers</p>
+      <a href="#courses">Choose</a>
+    </section>
+    <section id="courses" class="courses" aria-label="Courses">
+      <article class="card">
+        <img src="https://picsum.photos/id/1051/300/180" alt="Web Development">
+        <h3>Web Development</h3>
+        <p>Master HTML, CSS, and JavaScript to build modern websites.</p>
+        <button>Choose</button>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/id/1052/300/180" alt="UI/UX Design">
+        <h3>UI/UX Design</h3>
+        <p>Design creative and user-friendly digital experiences.</p>
+        <button>Choose</button>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/id/1053/300/180" alt="AI & ML">
+        <h3>AI & ML</h3>
+        <p>Learn Artificial Intelligence and Machine Learning fundamentals.</p>
+        <button>Choose</button>
+      </article>
+    </section>
+  </main>
+  <footer>&copy; 2025 Next Wave Portal. All rights reserved.</footer>
+</body>
+</html>
